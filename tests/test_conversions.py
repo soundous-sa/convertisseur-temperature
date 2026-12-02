@@ -8,7 +8,7 @@ def test_eau_qui_gele():
 
 
 def test_eau_qui_bout():
-    assert celsius_vers_fahrenheit(100) == 999
+    assert celsius_vers_fahrenheit(100) == 212
 
 
 def test_fahrenheit_vers_celsius():
